@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Nhận tiền miễn phí 💸</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #ffecd2, #fcb69f);
+      padding-top: 100px;
+    }
+    h1 {
+      margin-bottom: 40px;
+      color: #2c3e50;
+    }
+    button {
+      padding: 20px 40px;
+      font-size: 1.5em;
+      background: #27ae60;
+      color: white;
+      border: none;
+      border-radius: 15px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #219150;
+    }
+    #meme {
+      display: none;
+      margin-top: 30px;
+    }
+    #meme img {
+      max-width: 90%;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    }
+  </style>
+</head>
+<body>
+  <h1>💰 Nhấn vào nút dưới đây để nhận tiền miễn phí!</h1>
+  <button onclick="showMeme()">👉 Nhận tiền ngay</button>
+  <div id="meme">
+    <h2>Haha bị lừa rồi 🤣</h2>
+    <img src="https://i.imgur.com/3D5QbJG.png" alt="Có cái nịt">
+  </div>
+
+  <script>
+    function showMeme() {
+      document.getElementById("meme").style.display = "block";
+    }
+  </script>
+</body>
+</html>
